@@ -7,7 +7,6 @@
 [![Vite](https://img.shields.io/badge/Vite-6.4.4-646CFF.svg?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-Tasks%20Pose-00A4E4.svg?style=flat&logo=google&logoColor=white)](https://developers.google.com/mediapipe)
 [![Model](https://img.shields.io/badge/VTON-FASHN%201.5%20(Colab%20GPU)-FF6F00.svg?style=flat&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1.svg?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Community%208.2-47A248.svg?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
 **VastraView** is a full-stack, privacy-first virtual fitting room and body anthropometry platform. It delivers photorealistic 2D garment virtual try-on powered by **FASHN VTON 1.5** running seamlessly on the user's private Google Colab GPU (NVIDIA T4 or better), paired with real-time CPU-based 33-point body landmark measurement extraction and independent brand sizing recommendations.
